@@ -1,0 +1,16 @@
+/* Differences between NINA's thumbnail script and WordPress image sizes.
+   NINA "thumb/WxH/2/" pads the image into an exact WxH box on white; WordPress keeps the ratio,
+   so the box is recreated here with object-fit. */
+.item_partner img { width: 100%; height: auto; aspect-ratio: 158 / 108; object-fit: contain; background: #fff; }
+.logo img { aspect-ratio: 1 / 1; object-fit: contain; }
+
+/* NINA "thumb/WxH/1/" always crops to exactly WxH (even upscaling small photos);
+   WordPress never upscales, so small originals would come out shorter. Force the NINA ratio. */
+.images_sv img { aspect-ratio: 305 / 180; object-fit: cover; width: 100%; }
+.items_zoom1 img { aspect-ratio: 305 / 180; object-fit: cover; }
+#zoom-fig img { aspect-ratio: 610 / 360; object-fit: cover; width: 100%; }
+.img_sub_cn img { aspect-ratio: 380 / 295; object-fit: cover; }
+.img_sub_news img { aspect-ratio: 164 / 127; object-fit: cover; }
+.images_sv-l img { aspect-ratio: 270 / 370; object-fit: cover; }
+.img-yk-box img { aspect-ratio: 1 / 1; object-fit: cover; }
+.img1 img { aspect-ratio: 457 / 319; object-fit: cover; }

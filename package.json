@@ -1,0 +1,9 @@
+{
+  "name": "chothuexere-demo-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static demo server for the chothuexere.vn WordPress rebuild",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

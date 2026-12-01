@@ -1,0 +1,177 @@
+
+@import url("../css/fonts.css");
+.ddsmoothmenu {
+	width: calc(100% - 240px);
+	float: left;
+	position: relative;
+	z-index: 10;
+}
+.ddsmoothmenu ul {
+	width: 100%;
+	float: left;
+	z-index:100;
+	margin: 0;
+	padding: 0;
+	list-style-type: none;
+	overflow: visible !important; 
+	width: 100%;
+
+}
+/*Top level list items*/
+
+.ddsmoothmenu > ul
+{
+	display: flex;
+	align-items: center;
+	position: relative;
+}
+
+.ddsmoothmenu > ul > li  {
+	float: left;
+	position: relative;
+	z-index: 10 !important;
+	background: url('../images/line_menu.png') no-repeat top right;
+}
+.ddsmoothmenu > ul > li:last-child
+{
+	background: none;
+	border-right: 0;
+}
+
+.ddsmoothmenu > ul > li > a {
+	text-align: center;
+	display: block;
+	color: #fff;
+	text-decoration: none;
+	font-size: 15px;
+	font-family: 'RobotoMedium';
+	transition: all 0.5s;
+	-moz-transition: all 0.5s;
+	-webkit-transition: all 0.5s;
+	-o-transition:all 0.5s;
+	position: relative;
+	padding: 0 32px;
+	height: 46px;
+	text-transform: uppercase;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.ddsmoothmenu > ul > li.active > a
+{
+	background: #dd221f;
+	color: #fff;
+}
+
+.ddsmoothmenu > ul > li:hover > a {
+	background: #dd221f;
+	color: #fff;
+}
+
+/*1st sub level menu*/
+.ddsmoothmenu ul li ul {
+	display: none; /*collapse all sub menus to begin with*/
+	visibility: hidden;
+	background: #fffefe;
+    box-shadow: 1px 2px 13px rgba(0,0,0,0.14);
+    width: 250px;
+    position: absolute;
+    top: calc(100%) !important;
+    z-index: 10 !important;
+}
+.ddsmoothmenu > ul > li > ul
+{
+	left: 0 !important;
+}
+.ddsmoothmenu ul li ul li {
+	display: list-item;
+	float: left;
+	width: 100%;
+	margin-right:0px;
+	padding-right:0px;
+	padding:10px 10px 10px 10px !important;
+	height: auto !important;
+	line-height: normal !important;
+	border-bottom: 1px solid #ccc !important;
+	background: #07479e;
+	position: relative !important;
+}
+
+.ddsmoothmenu ul li ul li:last-child
+{
+	border: 0px !important;
+}
+
+.ddsmoothmenu ul li ul li:hover
+{
+	background:none !important;
+	margin-top: 0px !important;
+}
+
+.ddsmoothmenu ul > li > ul > li:hover
+{
+	background: #dd221f !important;
+}
+.ddsmoothmenu ul > li > ul > li:hover > a
+{
+	color: #fff !important;
+}
+
+.ddsmoothmenu ul li ul li a {
+	padding:0px 0px 0px 0px;
+	width: 100%;
+	float: left;
+	font-size: 15px;
+	border: 0px !important;
+	box-shadow: none !important;
+	text-transform: capitalize;
+	margin:0px !important;
+	color: #fff !important;
+	text-align: left;
+}
+.ddsmoothmenu ul li ul li:last-child a
+{
+	border: 0px !important;
+}
+
+/*All subsequent sub menu levels vertical offset after 1st level sub menu */
+.ddsmoothmenu ul li ul li ul {
+	margin-left:2px;
+	top: 0px !important;
+}
+/* Sub level menu links style */
+
+.ddsmoothmenu ul li ul li ul{
+	margin:0px;
+}
+/* Holly Hack for IE \*/
+* html .ddsmoothmenu {
+	height: 1%;
+	} /*Holly Hack for IE7 and below*/
+	/* ######### CSS classes applied to down and right arrow images  ######### */
+
+	.downarrowclass {
+		position: absolute;
+		top: 12px;
+		right: 7px;
+		display: none;
+	}
+	.rightarrowclass {
+		position: absolute;
+		top: 6px;
+		right: 5px;
+		display: none;
+	}
+	/* ######### CSS for shadow added to sub menus  ######### */
+
+	.ddshadow { /*shadow for NON CSS3 capable browsers*/
+		position: absolute;
+		left: 0;
+		top: 0;
+		width: 0;
+		height: 0;
+		background: silver;
+	}
+	.toplevelshadow { /*shadow opacity for NON CSS3 capable browsers. Doesn't work in IE*/
+	opacity: 0.8;
+}
